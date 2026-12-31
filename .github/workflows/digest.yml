@@ -1,0 +1,33 @@
+name: Daily tech trends digest
+
+on:
+  schedule:
+    - cron: "47 3 * * *" # 03:47 UTC = 19:47 Vancouver (PST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/digest.py
+      - name: Commit
+        run: |
+          git config user.name "jeongwookkim"
+          git config user.email "59384058+jeongwookkim@users.noreply.github.com"
+          git add digests README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "docs: tech trends digest $(date -u +%Y-%m-%d)"
+          git push
