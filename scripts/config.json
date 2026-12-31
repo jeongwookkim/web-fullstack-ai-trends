@@ -1,0 +1,15 @@
+{
+  "title": "Web, full-stack & AI trends",
+  "tagline": "Daily snapshot of web and full-stack engineering news, new projects, framework releases and AI tools for building products.",
+  "keywords": ["ai", "llms?", "gpts?", "chatgpt", "claude", "gemini", "openai", "anthropic", "agents?", "agentic", "mcp", "copilot", "cursor",
+               "javascript", "typescript", "js", "node(\\.js)?", "bun", "deno", "react", "next\\.?js", "vue", "svelte", "solid(js)?", "astro", "remix",
+               "vite", "webpack", "css", "html", "dom", "browsers?", "chrome", "firefox", "safari", "webkit", "web", "frontend", "full-?stack",
+               "wasm", "webassembly", "webgpu", "tailwind", "pwa", "ui", "ux", "design systems?", "accessibility", "a11y"],
+  "lobsters_tags": ["web", "javascript", "css", "browsers", "ai", "design", "api", "wasm", "practices"],
+  "github_topics": ["llm", "ai-agents", "mcp", "react", "nextjs", "typescript", "frontend", "fullstack"],
+  "release_repos": ["nodejs/node", "oven-sh/bun", "denoland/deno", "vercel/next.js", "facebook/react", "microsoft/TypeScript",
+                    "vitejs/vite", "sveltejs/svelte", "vuejs/core", "withastro/astro", "tailwindlabs/tailwindcss", "drizzle-team/drizzle-orm",
+                    "prisma/prisma", "honojs/hono", "vercel/ai", "anthropics/anthropic-sdk-typescript", "modelcontextprotocol/typescript-sdk"],
+  "huggingface": true,
+  "arxiv_query": ""
+}

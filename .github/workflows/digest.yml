@@ -1,4 +1,4 @@
-name: Daily tech trends digest
+name: Daily web, full-stack & AI trends digest
 
 on:
   schedule:
@@ -29,5 +29,5 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git commit -m "docs: tech trends digest $(date -u +%Y-%m-%d)"
+          git commit -m "docs: web, full-stack & AI trends digest $(date -u +%Y-%m-%d)"
           git push

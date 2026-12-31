@@ -1,58 +1,65 @@
-# Tech trends
+# Web, full-stack & AI trends
 
-A daily digest of backend, DevOps and web engineering news, new open-source projects and releases, collected by a scheduled GitHub Action ([scripts/digest.py](scripts/digest.py)).
+Daily snapshot of web and full-stack engineering news, new projects, framework releases and AI tools for building products. Collected daily by a scheduled GitHub Action ([scripts/digest.py](scripts/digest.py), sources in [scripts/config.json](scripts/config.json)).
 
 ## Latest: 2026-12-31
 
-Daily snapshot of backend, DevOps and web engineering news, new projects and releases. Collected automatically from public APIs.
+Daily snapshot of web and full-stack engineering news, new projects, framework releases and AI tools for building products. Collected automatically from public APIs.
 
 ## Hacker News
 
-- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) — 1083 points, [496 comments](https://news.ycombinator.com/item?id=51120999)
-- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — 946 points, [199 comments](https://news.ycombinator.com/item?id=51120884)
-- ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) — 561 points, [292 comments](https://news.ycombinator.com/item?id=51119124)
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) — 517 points, [329 comments](https://news.ycombinator.com/item?id=51125724)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — 948 points, [200 comments](https://news.ycombinator.com/item?id=51120884)
 - [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) — 506 points, [409 comments](https://news.ycombinator.com/item?id=51121955)
-- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) — 456 points, [114 comments](https://news.ycombinator.com/item?id=51127182)
-- [Down the USB-C rabbit hole](https://chuck.is/usb-c/) — 398 points, [236 comments](https://news.ycombinator.com/item?id=51121362)
-- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) — 388 points, [151 comments](https://news.ycombinator.com/item?id=51123718)
-- [A list of websites that are closed for the holidays](https://www.adriankrebs.ch/blog/holiday-shutdowns/) — 383 points, [231 comments](https://news.ycombinator.com/item?id=51117176)
-- [Vegetables are now half as nutritious than 60 years ago?](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) — 338 points, [166 comments](https://news.ycombinator.com/item?id=51120890)
+- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) — 460 points, [115 comments](https://news.ycombinator.com/item?id=51127182)
+- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) — 389 points, [151 comments](https://news.ycombinator.com/item?id=51123718)
+- [Request Your Claude Data](https://declauding.org/) — 241 points, [34 comments](https://news.ycombinator.com/item?id=51128612)
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) — 204 points, [69 comments](https://news.ycombinator.com/item?id=51115843)
+- [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) — 186 points, [203 comments](https://news.ycombinator.com/item?id=51123733)
+- [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic) — 166 points, [42 comments](https://news.ycombinator.com/item?id=51129158)
+- [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) — 119 points, [89 comments](https://news.ycombinator.com/item?id=51122825)
+- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) — 93 points, [35 comments](https://news.ycombinator.com/item?id=51117896)
 
 ## Lobsters
 
-- [Banning ZeroVer and verifying SemVer \| Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/) — 92 points · gleam, release · [discuss](https://lobste.rs/s/iylyjo)
-- [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636) — 38 points · security · [discuss](https://lobste.rs/s/qx84tq)
-- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) — 17 points · devops, linux · [discuss](https://lobste.rs/s/oycu6b)
-- [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/) — 36 points · security · [discuss](https://lobste.rs/s/cyikc0)
-- [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/) — 7 points · graphics, math · [discuss](https://lobste.rs/s/erkoqx)
-- [Introduction to Hyperdimensional Computing with Gistish](https://alexalejandre.com/programming/lisp/gistish-intro/) — 5 points · lisp, logiclangs · [discuss](https://lobste.rs/s/lilq3f)
-- [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657) — 48 points · person · [discuss](https://lobste.rs/s/t48tin)
-- [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html) — 30 points · programming · [discuss](https://lobste.rs/s/hmqabp)
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) — 6 points · cryptography, security · [discuss](https://lobste.rs/s/pos6bh)
-- [String operations are evil (2025)](https://boppreh.com/strings) — 37 points · programming · [discuss](https://lobste.rs/s/jyoe2x)
+- [Please Do Not Install Code Generated By LLMs Into GNU Packages](https://www.gnu.org/philosophy/tentative-no-llm-code.html) — 2 points · ai, law · [discuss](https://lobste.rs/s/0fidy2)
+- [Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline](https://kol-ot.org/en/) — 6 points · design, show, web · [discuss](https://lobste.rs/s/qhmynj)
 
 ## New GitHub repos (last 7 days)
 
-- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) ★3954 · Rust — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
-- [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) ★1344 · Rust — Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
-- [EddizEge/nobody](https://github.com/EddizEge/nobody) ★1181 · TypeScript — A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no i
-- [every-app/openhawk](https://github.com/every-app/openhawk) ★634 · TypeScript — The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
-- [parthkhxndelwal/whats-rs](https://github.com/parthkhxndelwal/whats-rs) ★535 · Rust — WhatsApp, how it's supposed to be! Unofficial, independent desktop client for WhatsApp, built in Rust
-- [thumanggors/cancut](https://github.com/thumanggors/cancut) ★513 · Rust — Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust
-- [lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli) ★390 · Rust — Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★5659 · JavaScript — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) ★2803 · Python — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) ★2138 · TypeScript — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F
+- [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) ★667 · JavaScript — Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier mode
+- [alesha-pro/Tundra](https://github.com/alesha-pro/Tundra) ★457 · C++ — Ampere-first LLM inference engine.
 - [HHAKOBIAN/claudus](https://github.com/HHAKOBIAN/claudus) ★339 · TypeScript — A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once
-- [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) ★315 · TypeScript — 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue
-- [ShintoKosei/apple-cross-action](https://github.com/ShintoKosei/apple-cross-action) ★282 · Python — Zero-Mac, zero-Xcode 5-OS Apple toolchain (macOS, iOS/iPadOS, watchOS, tvOS, visionOS) across Linux, native Windows, WSL2, Android Termux, HarmonyOS 7 & iOS/iPa
+- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) ★302 · Python — llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs
+- [resarytrew/bookworm](https://github.com/resarytrew/bookworm) ★272 · TypeScript — Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local libra
+- [haskaomni/mawari](https://github.com/haskaomni/mawari) ★226 · TypeScript — Mawari (回り) — Pure-frontend 360° 3D character creation studio & Web3D collectible showcase (BYOK, EN/ZH/JA)
+- [zhengxinlan1995-code/Atelier-Canvas](https://github.com/zhengxinlan1995-code/Atelier-Canvas) ★153 · TypeScript — Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包
+- [Mindus1/tapedeck](https://github.com/Mindus1/tapedeck) ★70 · Rust — Records Twitch, YouTube and Kick live streams automatically, with chat replay and a library of your own
+- [iur33/daybites](https://github.com/iur33/daybites) ★68 · Python — 食迹 DayBites · 支持图文、语音、多轮修正与确认入账的饮食记录 Agent。Next.js × FastAPI × SQLite
 
 ## Releases this week
 
 - [nodejs/node v27.0.0-alpha.0.6.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0) · 2026-12-30
 - [vercel/next.js v16.6.0-canary.41](https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41) · 2026-12-30 · pre-release
-- [rust-lang/rust 1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0) · 2026-12-24
-- [opentofu/opentofu v1.13.14](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) · 2026-12-28
-- [nestjs/nest v12.8.0](https://github.com/nestjs/nest/releases/tag/v12.8.0) · 2026-12-29
+- [vitejs/vite v8.5.0-beta.0](https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0) · 2026-12-24 · pre-release
+- [sveltejs/svelte svelte@5.64.0](https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0) · 2026-12-30
+- [vuejs/core v3.6.0-rc.21](https://github.com/vuejs/core/releases/tag/v3.6.0-rc.21) · 2026-12-25 · pre-release
+- [withastro/astro astro@7.5.5](https://github.com/withastro/astro/releases/tag/astro%407.5.5) · 2026-12-29
 - [honojs/hono v5.0.7](https://github.com/honojs/hono/releases/tag/v5.0.7) · 2026-12-30
+- [vercel/ai ai@7.1.23](https://github.com/vercel/ai/releases/tag/ai%407.1.23) · 2026-12-29
+
+## Trending on Hugging Face
+
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · automatic-speech-recognition · ♥3314
+- [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) · text-generation · ♥1198
+- [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · any-to-any · ♥813
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) · image-text-to-text · ♥12558
+- [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · image-text-to-text · ♥2567
+- [sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2) · text-to-video · ♥650
+- [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) · image-text-to-text · ♥1441
+- [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) · text-to-speech · ♥949
 
 ## Archive
 
