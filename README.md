@@ -9,9 +9,9 @@ Daily snapshot of web and full-stack engineering news, new projects, framework r
 ## Hacker News
 
 - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — 948 points, [200 comments](https://news.ycombinator.com/item?id=51120884)
-- [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) — 506 points, [409 comments](https://news.ycombinator.com/item?id=51121955)
-- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) — 460 points, [115 comments](https://news.ycombinator.com/item?id=51127182)
-- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) — 389 points, [151 comments](https://news.ycombinator.com/item?id=51123718)
+- [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) — 506 points, [410 comments](https://news.ycombinator.com/item?id=51121955)
+- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) — 460 points, [116 comments](https://news.ycombinator.com/item?id=51127182)
+- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) — 389 points, [152 comments](https://news.ycombinator.com/item?id=51123718)
 - [Request Your Claude Data](https://declauding.org/) — 241 points, [34 comments](https://news.ycombinator.com/item?id=51128612)
 - [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) — 204 points, [69 comments](https://news.ycombinator.com/item?id=51115843)
 - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) — 186 points, [203 comments](https://news.ycombinator.com/item?id=51123733)
@@ -27,7 +27,7 @@ Daily snapshot of web and full-stack engineering news, new projects, framework r
 ## New GitHub repos (last 7 days)
 
 - [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) ★5659 · JavaScript — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) ★2803 · Python — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) ★2806 · Python — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) ★2138 · TypeScript — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F
 - [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) ★667 · JavaScript — Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier mode
 - [alesha-pro/Tundra](https://github.com/alesha-pro/Tundra) ★457 · C++ — Ampere-first LLM inference engine.
@@ -52,7 +52,7 @@ Daily snapshot of web and full-stack engineering news, new projects, framework r
 
 ## Trending on Hugging Face
 
-- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · automatic-speech-recognition · ♥3314
+- [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) · automatic-speech-recognition · ♥3316
 - [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) · text-generation · ♥1198
 - [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) · any-to-any · ♥813
 - [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) · image-text-to-text · ♥12558
